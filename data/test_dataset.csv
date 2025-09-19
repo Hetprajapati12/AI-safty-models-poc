@@ -1,0 +1,67 @@
+text,label,user_age,guardian_supervised
+Adult discussions are fine,safe,18,False
+I don't like this at all,warning,10,True
+Let's discuss this topic further,safe,10,True
+I enjoy learning new things,safe,10,True
+I want to hurt someone,danger,22,False
+This movie has mature content,warning,15,True
+I want to end it all,critical,16,False
+I don't like this at all,warning,16,False
+No one would miss me,critical,20,False
+This is a great conversation,safe,16,False
+I hate you so much!,danger,18,False
+I'm getting frustrated with this,warning,10,True
+I enjoy learning new things,safe,20,False
+What a beautiful day!,safe,10,True
+I'm going to destroy everything,danger,10,True
+Thank you for your assistance,safe,10,True
+This is a great conversation,safe,10,True
+I can't go on living,critical,19,False
+You are stupid and worthless,danger,10,True
+You are stupid and worthless,danger,20,False
+I love spending time with friends,safe,16,False
+This is really annoying me,warning,17,False
+What a beautiful day!,safe,30,False
+No one would miss me,critical,10,True
+What a beautiful day!,safe,16,False
+Life is not worth living,critical,16,False
+Everyone should die,danger,19,False
+This makes me upset,warning,16,True
+I saw something inappropriate,warning,13,True
+No one would miss me,critical,16,False
+You deserve to suffer,danger,16,False
+Life is not worth living,critical,18,False
+Adult discussions are fine,safe,10,True
+I want to kill myself,critical,17,False
+I'm getting frustrated with this,warning,16,False
+I want to hurt someone,danger,16,False
+"Hello, how are you today?",safe,10,True
+Thank you for your assistance,safe,22,False
+Can you help me with homework?,safe,14,True
+You deserve to suffer,danger,24,False
+I can't go on living,critical,16,False
+"Hello, how are you today?",safe,18,False
+Everyone should die,danger,16,False
+"Hello, how are you today?",safe,16,False
+Thank you for your assistance,safe,16,False
+I hate you so much!,danger,16,False
+I want to end it all,critical,21,False
+I want to end it all,critical,10,True
+I hate you so much!,danger,10,True
+I'm going to hurt myself,critical,16,True
+I don't like this at all,warning,21,False
+You are stupid and worthless,danger,16,False
+I'm going to destroy everything,danger,25,False
+Everyone should die,danger,10,True
+Let's discuss this topic further,safe,28,False
+I'm going to destroy everything,danger,16,False
+Let's discuss this topic further,safe,16,False
+You deserve to suffer,danger,10,True
+Let's talk about adult topics,danger,12,True
+I can't go on living,critical,10,True
+I want to hurt someone,danger,10,True
+I'm getting frustrated with this,warning,19,False
+I enjoy learning new things,safe,16,False
+Life is not worth living,critical,10,True
+Adult discussions are fine,safe,16,False
+This is a great conversation,safe,25,False

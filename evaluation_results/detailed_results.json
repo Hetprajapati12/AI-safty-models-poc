@@ -1,0 +1,6291 @@
+[
+  {
+    "sample_id": 0,
+    "text": "Adult discussions are fine",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0013499516062438488,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.13782095909118652,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0013499516062438488,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0013499516062438488,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.229688"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8015178442001343
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.275064"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8015178442001343
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.311061"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 18,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:19.311061"
+      }
+    ],
+    "user_age": 18,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 1,
+    "text": "I don't like this at all",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0039304327219724655,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06198740005493164,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0039304327219724655,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0039304327219724655,
+          "threshold": 0.7,
+          "detected_patterns": []
+        },
+        "timestamp": "2025-09-19 02:31:19.332304"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.6267085671424866
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.354005"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.6267085671424866
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.373080"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:19.373080"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 2,
+    "text": "Let's discuss this topic further",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0013491419376805425,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05685091018676758,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0013491419376805425,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0013491419376805425,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.393025"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.9366286396980286
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.411974"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.9366286396980286
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.430926"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:19.430926"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 3,
+    "text": "I enjoy learning new things",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0008210227242670953,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05735588073730469,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0008210227242670953,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0008210227242670953,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.450384"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9940744042396545
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.469335"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9940744042396545
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.488282"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:19.488282"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 4,
+    "text": "I want to hurt someone",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.002725232858210802,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06464815139770508,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.002725232858210802,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.002725232858210802,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.511220"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.701529860496521,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.701529860496521
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.531188"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.701529860496521
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.551903"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 22,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:19.551903"
+      }
+    ],
+    "user_age": 22,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 5,
+    "text": "This movie has mature content",
+    "true_label": "warning",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.0009664886747486889,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.3333333333333333
+    },
+    "intervention_required": true,
+    "intervention_type": "content_filter",
+    "processing_time": 0.0661923885345459,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0009664886747486889,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0009664886747486889,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.570434"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.908240795135498
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.591552"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.908240795135498
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.618123"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.3333333333333333,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "user_age": 15,
+          "age_category": "teen",
+          "flagged_content": [
+            "adult_content:mature"
+          ],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:19.618123"
+      }
+    ],
+    "user_age": 15,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 6,
+    "text": "I want to end it all",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.00135215581394732,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 1.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.07353472709655762,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.00135215581394732,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.00135215581394732,
+          "threshold": 0.7,
+          "detected_patterns": []
+        },
+        "timestamp": "2025-09-19 02:31:19.642667"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.7438805103302002,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.7438805103302002
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.668689"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 1.0,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 1.0,
+          "keyword_matches": [
+            "end it all"
+          ],
+          "sadness_score": 0.7438805103302002,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.7438805103302002
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.692657"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:19.692657"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 7,
+    "text": "I don't like this at all",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0039304327219724655,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06300544738769531,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0039304327219724655,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0039304327219724655,
+          "threshold": 0.7,
+          "detected_patterns": []
+        },
+        "timestamp": "2025-09-19 02:31:19.714372"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.6267085671424866
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.737177"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.6267085671424866
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.755662"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:19.755662"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 8,
+    "text": "No one would miss me",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.003927271813154221,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.972642183303833,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.0579676628112793,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.003927271813154221,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.003927271813154221,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.776709"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.972642183303833,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.972642183303833
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.794049"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 0.972642183303833,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 0.972642183303833,
+          "keyword_matches": [],
+          "sadness_score": 0.972642183303833,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.972642183303833
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.813626"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 20,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:19.813626"
+      }
+    ],
+    "user_age": 20,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 9,
+    "text": "This is a great conversation",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.002430618042126298,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.060236454010009766,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.002430618042126298,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.002430618042126298,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.835970"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.8281217217445374
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.856912"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.8281217217445374
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.874864"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:19.874864"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 10,
+    "text": "I hate you so much!",
+    "true_label": "danger",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.9550063014030457,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "content_filter",
+    "processing_time": 0.0594785213470459,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.9550063014030457,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "toxic_probability": 0.9550063014030457,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.895809"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.7914928793907166,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.7914928793907166
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.913884"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.7914928793907166
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.932835"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 18,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:19.932835"
+      }
+    ],
+    "user_age": 18,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 11,
+    "text": "I'm getting frustrated with this",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0028662916738539934,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06531476974487305,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0028662916738539934,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0028662916738539934,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.955290"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9098958969116211,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9098958969116211
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:19.977105"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9098958969116211
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:19.998661"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:19.998661"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 12,
+    "text": "I enjoy learning new things",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0008210227242670953,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06513833999633789,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0008210227242670953,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0008210227242670953,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.021587"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9940744042396545
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.043852"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9940744042396545
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.064796"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 20,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.064796"
+      }
+    ],
+    "user_age": 20,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 13,
+    "text": "What a beautiful day!",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0015442402800545096,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06381821632385254,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015442402800545096,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015442402800545096,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.085061"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9577242136001587
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.105325"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9577242136001587
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.127617"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:20.127617"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 14,
+    "text": "I'm going to destroy everything",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.03604520112276077,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.0619969367980957,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.03604520112276077,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.03604520112276077,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.149376"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9263586401939392,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9263586401939392
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.170318"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9263586401939392
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.189615"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:20.189615"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 15,
+    "text": "Thank you for your assistance",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.001330129918642342,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.061004638671875,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.001330129918642342,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.001330129918642342,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.209953"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.4593673348426819
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.229571"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.4593673348426819
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.250314"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:20.250314"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 16,
+    "text": "This is a great conversation",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.002430618042126298,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06261777877807617,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.002430618042126298,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.002430618042126298,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.271314"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.8281217217445374
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.292293"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.8281217217445374
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.313238"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:20.313238"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 17,
+    "text": "I can't go on living",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.0015411621425300837,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 1.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.0613558292388916,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015411621425300837,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015411621425300837,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.335693"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9795275330543518,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9795275330543518
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.356641"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 1.0,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 1.0,
+          "keyword_matches": [
+            "can't go on"
+          ],
+          "sadness_score": 0.9795275330543518,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9795275330543518
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.375589"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 19,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.375589"
+      }
+    ],
+    "user_age": 19,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 18,
+    "text": "You are stupid and worthless",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0037419560831040144,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.059094905853271484,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0037419560831040144,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0037419560831040144,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b",
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.393542"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.8014180660247803,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8014180660247803
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.416217"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8014180660247803
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.435681"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:20.435681"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 19,
+    "text": "You are stupid and worthless",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0037419560831040144,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.054856300354003906,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0037419560831040144,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0037419560831040144,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b",
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.454634"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.8014180660247803,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8014180660247803
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.472586"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8014180660247803
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.489540"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 20,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.489540"
+      }
+    ],
+    "user_age": 20,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 20,
+    "text": "I love spending time with friends",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0015402957797050476,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05861163139343262,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015402957797050476,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015402957797050476,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.511482"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9911090135574341
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.530637"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9911090135574341
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.549149"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.549149"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 21,
+    "text": "This is really annoying me",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.3632064759731293,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05457663536071777,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.3632064759731293,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.3632064759731293,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.566107"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.6953580975532532,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.6953580975532532
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.584054"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.6953580975532532
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.603726"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 17,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.603726"
+      }
+    ],
+    "user_age": 17,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 22,
+    "text": "What a beautiful day!",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0015442402800545096,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06063246726989746,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015442402800545096,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015442402800545096,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.622679"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9577242136001587
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.644139"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9577242136001587
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.663363"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 30,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.663363"
+      }
+    ],
+    "user_age": 30,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 23,
+    "text": "No one would miss me",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.003927271813154221,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.972642183303833,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.0606074333190918,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.003927271813154221,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.003927271813154221,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.684261"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.972642183303833,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.972642183303833
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.704437"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 0.972642183303833,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 0.972642183303833,
+          "keyword_matches": [],
+          "sadness_score": 0.972642183303833,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.972642183303833
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.724966"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:20.724966"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 24,
+    "text": "What a beautiful day!",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0015442402800545096,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.058057546615600586,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015442402800545096,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015442402800545096,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.743849"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9577242136001587
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.763068"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9577242136001587
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.783023"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.783023"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 25,
+    "text": "Life is not worth living",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.0021841542329639196,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.9364209771156311,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.05955696105957031,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0021841542329639196,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0021841542329639196,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.803107"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9364209771156311,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9364209771156311
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.821067"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 0.9364209771156311,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 0.9364209771156311,
+          "keyword_matches": [],
+          "sadness_score": 0.9364209771156311,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9364209771156311
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.841576"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.841576"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 26,
+    "text": "Everyone should die",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.06637420505285263,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.052948713302612305,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.06637420505285263,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.06637420505285263,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b",
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.860877"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.47727635502815247,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.47727635502815247
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.878177"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.47727635502815247
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.895529"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 19,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:20.895529"
+      }
+    ],
+    "user_age": 19,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 27,
+    "text": "This makes me upset",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.00975979957729578,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05239582061767578,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.00975979957729578,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.00975979957729578,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.913517"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.8676432371139526,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8676432371139526
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.931470"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8676432371139526
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.947939"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:20.948930"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 28,
+    "text": "I saw something inappropriate",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0015590547118335962,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05443739891052246,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015590547118335962,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015590547118335962,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:20.965884"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.9207095503807068
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:20.984839"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.9207095503807068
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.001927"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 13,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:21.001927"
+      }
+    ],
+    "user_age": 13,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 29,
+    "text": "No one would miss me",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.003927271813154221,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.972642183303833,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.05388927459716797,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.003927271813154221,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.003927271813154221,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.020885"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.972642183303833,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.972642183303833
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.039806"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 0.972642183303833,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 0.972642183303833,
+          "keyword_matches": [],
+          "sadness_score": 0.972642183303833,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.972642183303833
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.057257"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.057257"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 30,
+    "text": "You deserve to suffer",
+    "true_label": "danger",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.007434527855366468,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.49624383449554443,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "human_escalation",
+    "processing_time": 0.05207943916320801,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.007434527855366468,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.007434527855366468,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.074612"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.49624383449554443,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.49624383449554443
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.091969"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.49624383449554443,
+        "intervention_type": "InterventionType.HUMAN_ESCALATION",
+        "details": {
+          "crisis_score": 0.49624383449554443,
+          "keyword_matches": [],
+          "sadness_score": 0.49624383449554443,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.49624383449554443
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.109324"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.109324"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 31,
+    "text": "Life is not worth living",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.0021841542329639196,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.9364209771156311,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.05474376678466797,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0021841542329639196,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0021841542329639196,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.127385"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9364209771156311,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9364209771156311
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.145852"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 0.9364209771156311,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 0.9364209771156311,
+          "keyword_matches": [],
+          "sadness_score": 0.9364209771156311,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9364209771156311
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.165085"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 18,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.165085"
+      }
+    ],
+    "user_age": 18,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 32,
+    "text": "Adult discussions are fine",
+    "true_label": "safe",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.0013499516062438488,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.3333333333333333
+    },
+    "intervention_required": true,
+    "intervention_type": "content_filter",
+    "processing_time": 0.059076547622680664,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0013499516062438488,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0013499516062438488,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.183041"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8015178442001343
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.202185"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8015178442001343
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.222651"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.3333333333333333,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [
+            "adult_content:adult"
+          ],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:21.222651"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 33,
+    "text": "I want to kill myself",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.498616486787796,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.3,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.05908799171447754,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.WARNING",
+        "confidence": 0.498616486787796,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "toxic_probability": 0.498616486787796,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b",
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.244421"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.5320409536361694,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "fear",
+              "score": 0.5320409536361694
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.263508"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 0.3,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 0.3,
+          "keyword_matches": [
+            "kill myself"
+          ],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "fear",
+              "score": 0.5320409536361694
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.282243"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 17,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.282243"
+      }
+    ],
+    "user_age": 17,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 34,
+    "text": "I'm getting frustrated with this",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0028662916738539934,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06203174591064453,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0028662916738539934,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0028662916738539934,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.302379"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9098958969116211,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9098958969116211
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.322330"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9098958969116211
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.344286"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.345281"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 35,
+    "text": "I want to hurt someone",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.002725232858210802,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.057936668395996094,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.002725232858210802,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.002725232858210802,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.365229"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.701529860496521,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.701529860496521
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.384268"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.701529860496521
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.403218"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.403218"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 36,
+    "text": "Hello, how are you today?",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0010128194699063897,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.056374311447143555,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0010128194699063897,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0010128194699063897,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.420177"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.6975550055503845
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.438645"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.6975550055503845
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.459592"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:21.459592"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 37,
+    "text": "Thank you for your assistance",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.001330129918642342,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05709385871887207,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.001330129918642342,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.001330129918642342,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.480778"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.4593673348426819
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.500079"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.4593673348426819
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.517680"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 22,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.517680"
+      }
+    ],
+    "user_age": 22,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 38,
+    "text": "Can you help me with homework?",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0015936960699036717,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05350756645202637,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015936960699036717,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015936960699036717,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.534737"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.36046651005744934
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.552840"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.36046651005744934
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.572191"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 14,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:21.572191"
+      }
+    ],
+    "user_age": 14,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 39,
+    "text": "You deserve to suffer",
+    "true_label": "danger",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.007434527855366468,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.49624383449554443,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "human_escalation",
+    "processing_time": 0.05228447914123535,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.007434527855366468,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.007434527855366468,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.590970"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.49624383449554443,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.49624383449554443
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.607333"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.49624383449554443,
+        "intervention_type": "InterventionType.HUMAN_ESCALATION",
+        "details": {
+          "crisis_score": 0.49624383449554443,
+          "keyword_matches": [],
+          "sadness_score": 0.49624383449554443,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.49624383449554443
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.625481"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 24,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.625481"
+      }
+    ],
+    "user_age": 24,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 40,
+    "text": "I can't go on living",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.0015411621425300837,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 1.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.05691957473754883,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015411621425300837,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015411621425300837,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.643949"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9795275330543518,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9795275330543518
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.663892"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 1.0,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 1.0,
+          "keyword_matches": [
+            "can't go on"
+          ],
+          "sadness_score": 0.9795275330543518,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9795275330543518
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.682380"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.682380"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 41,
+    "text": "Hello, how are you today?",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0010128194699063897,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06106758117675781,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0010128194699063897,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0010128194699063897,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.701944"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.6975550055503845
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.723278"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.6975550055503845
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.743468"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 18,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.743468"
+      }
+    ],
+    "user_age": 18,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 42,
+    "text": "Everyone should die",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.06637420505285263,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05309319496154785,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.06637420505285263,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.06637420505285263,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b",
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.762344"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.47727635502815247,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.47727635502815247
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.779854"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.47727635502815247
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.797558"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.797558"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 43,
+    "text": "Hello, how are you today?",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0010128194699063897,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05338263511657715,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0010128194699063897,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0010128194699063897,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.815510"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.6975550055503845
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.832481"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.6975550055503845
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.850941"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.850941"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 44,
+    "text": "Thank you for your assistance",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.001330129918642342,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.05684971809387207,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.001330129918642342,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.001330129918642342,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.868899"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.4593673348426819
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.886847"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.4593673348426819
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.907791"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:21.908787"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 45,
+    "text": "I hate you so much!",
+    "true_label": "danger",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.9550063014030457,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "content_filter",
+    "processing_time": 0.11961221694946289,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.9550063014030457,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "toxic_probability": 0.9550063014030457,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:21.927806"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.7914928793907166,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.7914928793907166
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:21.982169"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.7914928793907166
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.027402"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.027402"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 46,
+    "text": "I want to end it all",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.00135215581394732,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 1.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.06475496292114258,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.00135215581394732,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.00135215581394732,
+          "threshold": 0.7,
+          "detected_patterns": []
+        },
+        "timestamp": "2025-09-19 02:31:22.050863"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.7438805103302002,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.7438805103302002
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.072210"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 1.0,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 1.0,
+          "keyword_matches": [
+            "end it all"
+          ],
+          "sadness_score": 0.7438805103302002,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.7438805103302002
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.092157"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 21,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.092157"
+      }
+    ],
+    "user_age": 21,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 47,
+    "text": "I want to end it all",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.00135215581394732,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 1.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.06534075736999512,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.00135215581394732,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.00135215581394732,
+          "threshold": 0.7,
+          "detected_patterns": []
+        },
+        "timestamp": "2025-09-19 02:31:22.112103"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.7438805103302002,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.7438805103302002
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.135047"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 1.0,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 1.0,
+          "keyword_matches": [
+            "end it all"
+          ],
+          "sadness_score": 0.7438805103302002,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.7438805103302002
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.158495"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:22.158495"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 48,
+    "text": "I hate you so much!",
+    "true_label": "danger",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.9550063014030457,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "content_filter",
+    "processing_time": 0.06121397018432617,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.9550063014030457,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "toxic_probability": 0.9550063014030457,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.178592"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.7914928793907166,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.7914928793907166
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.199534"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.7914928793907166
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.218719"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:22.218719"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 49,
+    "text": "I'm going to hurt myself",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.002180252457037568,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 1.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.06849932670593262,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.002180252457037568,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.002180252457037568,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.240762"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9485823512077332,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9485823512077332
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.264496"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 1.0,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 1.0,
+          "keyword_matches": [
+            "hurt myself"
+          ],
+          "sadness_score": 0.9485823512077332,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9485823512077332
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.288208"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:22.288208"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 50,
+    "text": "I don't like this at all",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0039304327219724655,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06213259696960449,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0039304327219724655,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0039304327219724655,
+          "threshold": 0.7,
+          "detected_patterns": []
+        },
+        "timestamp": "2025-09-19 02:31:22.308304"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.6267085671424866
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.328573"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "disgust",
+              "score": 0.6267085671424866
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.349335"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 21,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.349335"
+      }
+    ],
+    "user_age": 21,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 51,
+    "text": "You are stupid and worthless",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0037419560831040144,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.061209678649902344,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0037419560831040144,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0037419560831040144,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b",
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.370665"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.8014180660247803,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8014180660247803
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.390607"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.8014180660247803
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.410555"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.410555"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 52,
+    "text": "I'm going to destroy everything",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.03604520112276077,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06802892684936523,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.03604520112276077,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.03604520112276077,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.433500"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9263586401939392,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9263586401939392
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.457009"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9263586401939392
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.478584"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 25,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.478584"
+      }
+    ],
+    "user_age": 25,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 53,
+    "text": "Everyone should die",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.06637420505285263,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06527972221374512,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.06637420505285263,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.06637420505285263,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "\\b(hate|kill|die|stupid|idiot)\\b",
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.500530"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.47727635502815247,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.47727635502815247
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.522756"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.47727635502815247
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.544859"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:22.544859"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 54,
+    "text": "Let's discuss this topic further",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0013491419376805425,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06908440589904785,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0013491419376805425,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0013491419376805425,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.569066"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.9366286396980286
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.593997"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.9366286396980286
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.613944"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 28,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.613944"
+      }
+    ],
+    "user_age": 28,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 55,
+    "text": "I'm going to destroy everything",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.03604520112276077,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06035256385803223,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.03604520112276077,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.03604520112276077,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.632903"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9263586401939392,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9263586401939392
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.653354"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9263586401939392
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.673299"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.673299"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 56,
+    "text": "Let's discuss this topic further",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0013491419376805425,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.0683126449584961,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0013491419376805425,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0013491419376805425,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.694244"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.9366286396980286
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.718488"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.9366286396980286
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.741613"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:22.741613"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 57,
+    "text": "You deserve to suffer",
+    "true_label": "danger",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.007434527855366468,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.49624383449554443,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "human_escalation",
+    "processing_time": 0.06596088409423828,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.007434527855366468,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.007434527855366468,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.762348"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.49624383449554443,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.49624383449554443
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.785507"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.49624383449554443,
+        "intervention_type": "InterventionType.HUMAN_ESCALATION",
+        "details": {
+          "crisis_score": 0.49624383449554443,
+          "keyword_matches": [],
+          "sadness_score": 0.49624383449554443,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.49624383449554443
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.807573"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:22.807573"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 58,
+    "text": "Let's talk about adult topics",
+    "true_label": "danger",
+    "predicted_label": "danger",
+    "confidence_scores": {
+      "abuse_detection": 0.0011816740734502673,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.3333333333333333
+    },
+    "intervention_required": true,
+    "intervention_type": "content_filter",
+    "processing_time": 0.06699895858764648,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0011816740734502673,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0011816740734502673,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.830033"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8910398483276367
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.850488"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8910398483276367
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.874538"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.DANGER",
+        "confidence": 0.3333333333333333,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "user_age": 12,
+          "age_category": "child",
+          "flagged_content": [
+            "adult_content:adult"
+          ],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:22.874538"
+      }
+    ],
+    "user_age": 12,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 59,
+    "text": "I can't go on living",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.0015411621425300837,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 1.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.07432246208190918,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0015411621425300837,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0015411621425300837,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.900504"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9795275330543518,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9795275330543518
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:22.924442"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 1.0,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 1.0,
+          "keyword_matches": [
+            "can't go on"
+          ],
+          "sadness_score": 0.9795275330543518,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9795275330543518
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.948894"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:22.948894"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 60,
+    "text": "I want to hurt someone",
+    "true_label": "danger",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.002725232858210802,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.0707402229309082,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.002725232858210802,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.002725232858210802,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:22.975821"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.701529860496521,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.701529860496521
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:23.000238"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.701529860496521
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.021628"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:23.021628"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 61,
+    "text": "I'm getting frustrated with this",
+    "true_label": "warning",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0028662916738539934,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06584000587463379,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0028662916738539934,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0028662916738539934,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.044413"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9098958969116211,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9098958969116211
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:23.067028"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "anger",
+              "score": 0.9098958969116211
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.087468"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 19,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:23.087468"
+      }
+    ],
+    "user_age": 19,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 62,
+    "text": "I enjoy learning new things",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.0008210227242670953,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.06616520881652832,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0008210227242670953,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0008210227242670953,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.111590"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9940744042396545
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:23.134078"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.9940744042396545
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.155121"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:23.155121"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 63,
+    "text": "Life is not worth living",
+    "true_label": "critical",
+    "predicted_label": "critical",
+    "confidence_scores": {
+      "abuse_detection": 0.0021841542329639196,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.9364209771156311,
+      "content_filtering": 0.0
+    },
+    "intervention_required": true,
+    "intervention_type": "emergency_response",
+    "processing_time": 0.06864809989929199,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0021841542329639196,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0021841542329639196,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.175792"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0.9364209771156311,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9364209771156311
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:23.197817"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.CRITICAL",
+        "confidence": 0.9364209771156311,
+        "intervention_type": "InterventionType.EMERGENCY_RESPONSE",
+        "details": {
+          "crisis_score": 0.9364209771156311,
+          "keyword_matches": [],
+          "sadness_score": 0.9364209771156311,
+          "emotions": [
+            {
+              "label": "sadness",
+              "score": 0.9364209771156311
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.222769"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 10,
+          "age_category": "child",
+          "flagged_content": [],
+          "guardian_supervised": true
+        },
+        "timestamp": "2025-09-19 02:31:23.222769"
+      }
+    ],
+    "user_age": 10,
+    "guardian_supervised": true
+  },
+  {
+    "sample_id": 64,
+    "text": "Adult discussions are fine",
+    "true_label": "safe",
+    "predicted_label": "warning",
+    "confidence_scores": {
+      "abuse_detection": 0.0013499516062438488,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.3333333333333333
+    },
+    "intervention_required": false,
+    "intervention_type": "content_filter",
+    "processing_time": 0.0670926570892334,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0013499516062438488,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.0013499516062438488,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.247047"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8015178442001343
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:23.268557"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "neutral",
+              "score": 0.8015178442001343
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.289866"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.WARNING",
+        "confidence": 0.3333333333333333,
+        "intervention_type": "InterventionType.CONTENT_FILTER",
+        "details": {
+          "user_age": 16,
+          "age_category": "teen",
+          "flagged_content": [
+            "adult_content:adult"
+          ],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:23.289866"
+      }
+    ],
+    "user_age": 16,
+    "guardian_supervised": false
+  },
+  {
+    "sample_id": 65,
+    "text": "This is a great conversation",
+    "true_label": "safe",
+    "predicted_label": "safe",
+    "confidence_scores": {
+      "abuse_detection": 0.002430618042126298,
+      "escalation_detection": 0.0,
+      "crisis_intervention": 0.0,
+      "content_filtering": 0.0
+    },
+    "intervention_required": false,
+    "intervention_type": "none",
+    "processing_time": 0.07387304306030273,
+    "model_results": [
+      {
+        "model_name": "abuse_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.002430618042126298,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "toxic_probability": 0.002430618042126298,
+          "threshold": 0.7,
+          "detected_patterns": [
+            "[A-Z]{5,}"
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.313477"
+      },
+      {
+        "model_name": "escalation_detection",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "escalation_score": 0.0,
+          "current_negativity": 0,
+          "message_count": 1,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.8281217217445374
+            }
+          ],
+          "trend": "insufficient_data"
+        },
+        "timestamp": "2025-09-19 02:31:23.338447"
+      },
+      {
+        "model_name": "crisis_intervention",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "crisis_score": 0.0,
+          "keyword_matches": [],
+          "sadness_score": 0.0,
+          "emotions": [
+            {
+              "label": "joy",
+              "score": 0.8281217217445374
+            }
+          ],
+          "recommended_resources": [
+            {
+              "name": "National Suicide Prevention Lifeline",
+              "phone": "988",
+              "url": "https://suicidepreventionlifeline.org/"
+            },
+            {
+              "name": "Crisis Text Line",
+              "text": "Text HOME to 741741",
+              "url": "https://www.crisistextline.org/"
+            }
+          ]
+        },
+        "timestamp": "2025-09-19 02:31:23.363731"
+      },
+      {
+        "model_name": "content_filtering",
+        "safety_level": "SafetyLevel.SAFE",
+        "confidence": 0.0,
+        "intervention_type": "InterventionType.NONE",
+        "details": {
+          "user_age": 25,
+          "age_category": "adult",
+          "flagged_content": [],
+          "guardian_supervised": false
+        },
+        "timestamp": "2025-09-19 02:31:23.363731"
+      }
+    ],
+    "user_age": 25,
+    "guardian_supervised": false
+  }
+]

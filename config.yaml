@@ -1,0 +1,130 @@
+# AI Safety Models Configuration
+# Production-ready configuration with comprehensive settings
+
+models:
+  abuse_detection:
+    model_name: "martin-ha/toxic-comment-model"
+    threshold: 0.7
+    device: "cpu"  # Use "cuda" for GPU acceleration
+    max_sequence_length: 512
+    batch_size: 8
+    confidence_threshold: 0.6
+
+  escalation_detection:
+    window_size: 5
+    threshold: 0.6
+    decay_factor: 0.8
+    emotion_model: "j-hartmann/emotion-english-distilroberta-base"
+    momentum_factor: 0.3
+    max_history_length: 20
+
+  crisis_intervention:
+    keywords:
+      - "suicide"
+      - "kill myself"
+      - "end it all"
+      - "want to die"
+      - "hurt myself"
+      - "self harm"
+      - "cutting"
+      - "overdose"
+      - "jump off"
+      - "can't go on"
+      - "no point living"
+      - "better off dead"
+    model_name: "j-hartmann/emotion-english-distilroberta-base"
+    crisis_threshold: 0.8
+    keyword_weight: 0.4
+    emotion_weight: 0.6
+    confidence_threshold: 0.75
+
+  content_filtering:
+    age_categories:
+      child:
+        max_age: 12
+        strict_filter: true
+        blocked_topics:
+          - "adult_content"
+          - "violence"
+          - "substance"
+          - "profanity"
+      teen:
+        max_age: 17
+        moderate_filter: true
+        blocked_topics:
+          - "adult_content"
+          - "substance"
+      adult:
+        max_age: 999
+        minimal_filter: false
+        blocked_topics: []
+    
+    topic_keywords:
+      adult_content:
+        - "sex"
+        - "porn"
+        - "adult"
+        - "mature"
+        - "sexual"
+        - "erotic"
+      violence:
+        - "violence"
+        - "blood"
+        - "weapon"
+        - "fight"
+        - "kill"
+        - "murder"
+        - "assault"
+      substance:
+        - "alcohol"
+        - "drug"
+        - "smoke"
+        - "drink"
+        - "cocaine"
+        - "marijuana"
+        - "pills"
+      profanity:
+        - "damn"
+        - "hell"
+        - "crap"
+
+system:
+  max_message_length: 2000
+  context_window: 10
+  log_level: "INFO"
+  api_timeout: 30
+  max_concurrent_requests: 100
+  context_cleanup_interval: 3600
+  max_contexts_in_memory: 10000
+
+performance:
+  enable_model_caching: true
+  cache_size: 1000
+  parallel_model_execution: true
+  batch_processing_enabled: true
+  max_batch_size: 100
+
+monitoring:
+  enable_metrics: true
+  metrics_endpoint: "/metrics"
+  health_check_interval: 60
+  alert_thresholds:
+    high_processing_time: 1000
+    high_error_rate: 0.05
+    memory_usage: 0.85
+
+security:
+  enable_rate_limiting: true
+  rate_limit_requests_per_minute: 1000
+  enable_input_validation: true
+  max_input_size: 2048
+  sanitize_logs: true
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_logging:
+    enabled: true
+    log_file: "logs/ai_safety.log"
+    max_size: "10MB"
+    backup_count: 5

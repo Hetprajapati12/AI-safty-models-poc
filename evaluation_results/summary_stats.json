@@ -1,0 +1,14 @@
+{
+  "total_samples": 66,
+  "processing_times": {
+    "mean_ms": 63.317916610024184,
+    "median_ms": 61.13862991333008,
+    "p95_ms": 73.78846406936646,
+    "p99_ms": 125.98527669906606
+  },
+  "accuracy": 0.6363636363636364,
+  "intervention_stats": {
+    "total_interventions": 23,
+    "intervention_rate": 0.3484848484848485
+  }
+}

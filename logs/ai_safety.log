@@ -1,0 +1,14 @@
+2025-09-19 08:26:56,788 - SafetyOrchestrator - INFO - Initializing Safety Orchestrator
+2025-09-19 08:26:56,789 - AbuseLanguageDetector - INFO - Loading abuse detection model: martin-ha/toxic-comment-model
+2025-09-19 08:26:59,280 - AbuseLanguageDetector - INFO - Abuse detection model initialized successfully
+2025-09-19 08:26:59,280 - SafetyOrchestrator - INFO - Model abuse_detection initialized successfully
+2025-09-19 08:26:59,281 - EscalationPatternRecognizer - INFO - Initializing escalation pattern recognizer
+2025-09-19 08:27:01,367 - EscalationPatternRecognizer - INFO - Escalation pattern recognizer initialized successfully
+2025-09-19 08:27:01,368 - SafetyOrchestrator - INFO - Model escalation_detection initialized successfully
+2025-09-19 08:27:01,368 - CrisisInterventionDetector - INFO - Initializing crisis intervention detector
+2025-09-19 08:27:03,357 - CrisisInterventionDetector - INFO - Crisis intervention detector initialized successfully
+2025-09-19 08:27:03,357 - SafetyOrchestrator - INFO - Model crisis_intervention initialized successfully
+2025-09-19 08:27:03,357 - ContentFilter - INFO - Initializing content filter
+2025-09-19 08:27:03,357 - ContentFilter - INFO - Content filter initialized successfully
+2025-09-19 08:27:03,357 - SafetyOrchestrator - INFO - Model content_filtering initialized successfully
+2025-09-19 08:27:03,358 - SafetyOrchestrator - INFO - Safety Orchestrator initialization complete
